@@ -1,0 +1,9 @@
+# Raji Folashayo — portfolio website
+# BEFORE DEPLOYING: replace YOUR-SITE below with the real claimed
+# free Netlify subdomain (e.g. raji-folashayo.netlify.app), so the
+# sitemap line points at the live address.
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+
+Sitemap: https://YOUR-SITE.netlify.app/sitemap.xml
