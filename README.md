@@ -58,7 +58,7 @@ A plain static site — no framework, no build step, no dependencies:
 3. Claim the free site name (first choice: `raji-folashayo`, giving
    `raji-folashayo.netlify.app`; availability is only known at claim time).
 4. **Before deploying publicly:** replace every
-   `https://YOUR-SITE.netlify.app` placeholder in `index.html`,
+   `https://rajifolashayo.netlify.app` placeholder in `index.html`,
    `sitemap.xml` and `robots.txt` with the real claimed address (canonical,
    `og:url`, `og:image`, structured data, sitemap), then verify.
 5. **Enquiry form:** Netlify Forms detects the `project-enquiry` form at
