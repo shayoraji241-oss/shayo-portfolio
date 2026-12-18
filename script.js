@@ -41,7 +41,7 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.01, rootMargin: "0px 0px 12% 0px" });
     revealEls.forEach(function (el) { observer.observe(el); });
   }
 

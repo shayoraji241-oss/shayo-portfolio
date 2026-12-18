@@ -24,12 +24,14 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
+# CSS/JS must revalidate so a layout fix can never be masked by a
+# stale cached stylesheet against new HTML (the portrait-stretch bug).
 [[headers]]
   for = "/styles.css"
   [headers.values]
-    Cache-Control = "public, max-age=3600"
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
   for = "/script.js"
   [headers.values]
-    Cache-Control = "public, max-age=3600"
+    Cache-Control = "public, max-age=0, must-revalidate"
